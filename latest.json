@@ -1,29 +1,29 @@
 {
   "payload": {
-    "version": "2.7.0",
-    "published": "2026-11-27",
-    "notes": "docx脱敏补齐页眉页脚、文本框、脚注尾注、嵌套表格、内容控件与超链接文字（此前导出件里这些位置的实体会原样带出，请尽快升级）；新增交易工作组名单里的人名与知名投行／律所／会计师事务所简称识别；文本预览新增「版式」视图；清单里点「改」后不再弹遮罩、不扣试用次数；品牌字标更新。",
+    "version": "2.8.0",
+    "published": "2026-12-23",
+    "notes": "修复v2.6.0／v2.7.0打包版在特定中文文档上可能必现闪退的问题（请尽快升级）；PDF页支持直接拖入JPG／PNG等图片脱敏；导出docx新增可选「清除文档属性」；修复扫描件OCR静默漏行；文本脱敏项支持点击就地连改；新增首次打开15步新手引导、PDF导出统一为黑色选项与随包完整性校验。",
     "key": "v1",
     "assets": {
       "darwin-arm64": {
-        "url": "https://github.com/onehumburger/DataMasker-releases/releases/download/v2.7.0/DataMasker-Trial-macOS-AppleSilicon-v2.7.0.dmg",
-        "sha256": "0298d74d4cc2ebee8bef1ae66580af846f8a2bf462eb37397c1284cc274b8756",
+        "url": "https://github.com/onehumburger/DataMasker-releases/releases/download/v2.8.0/DataMasker-Trial-macOS-AppleSilicon-v2.8.0.dmg",
+        "sha256": "b486b4d1c7df9647dd93cce6e4e11cfb62bb54361c1d239dabaef808f5bfbc7b",
         "kind": "dmg",
-        "size": 156153115
+        "size": 156521438
       },
       "darwin-x86_64": {
-        "url": "https://github.com/onehumburger/DataMasker-releases/releases/download/v2.7.0/DataMasker-Trial-macOS-Intel-v2.7.0.dmg",
-        "sha256": "ceaf167488d95fe525bece306488af622b91fef0af43ef49c255dddf60a05acb",
+        "url": "https://github.com/onehumburger/DataMasker-releases/releases/download/v2.8.0/DataMasker-Trial-macOS-Intel-v2.8.0.dmg",
+        "sha256": "283e522cd67bd28d1eda3d0925d0d200acb154141e337822535cbc58b15c7edd",
         "kind": "dmg",
-        "size": 153750621
+        "size": 154364678
       },
       "win32-amd64": {
-        "url": "https://github.com/onehumburger/DataMasker-releases/releases/download/v2.7.0/DataMasker-Trial-Windows-Setup-v2.7.0.exe",
-        "sha256": "bd6ae2239afc31bd22936033fdf4f6f583751fbc36b5af7996419a3b263d9123",
+        "url": "https://github.com/onehumburger/DataMasker-releases/releases/download/v2.8.0/DataMasker-Trial-Windows-Setup-v2.8.0.exe",
+        "sha256": "738a1cfb56ed58cd1208e689591397046cd8e7be4d7dd15682d07ff44ca1d083",
         "kind": "exe",
-        "size": 105354056
+        "size": 105362405
       }
     }
   },
-  "sig": "RCtrC/TI4/H/DDjvjRAURmL972gI5LuOrQnYfmFQdZv7E/Npqu9SA4/a6TrmUM4Siy+MJndALZOktdL67hKYDQ=="
+  "sig": "QuzKkWPjY0tN96BScRRwKGcrxZZ7InYE7XJgvs+9oEjzxoFXJIcO0TLl+FVLVKDDMuIXE36r75iGz8+zyD25Aw=="
 }
